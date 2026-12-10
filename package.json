@@ -1,0 +1,18 @@
+{
+  "name": "home_work_7.6",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "konstantin_t",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run --browser chrome --headed",
+    "test2": "cypress run --browser chrome --headless",
+    "test3": "cypress run --browser electron --headed --config-file cypress.mobile.config.js",
+    "test4": "cypress run --browser electron --headless --config-file cypress.mobile.config.js"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.1"
+  }
+}
